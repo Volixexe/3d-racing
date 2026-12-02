@@ -1,0 +1,39 @@
+[gd_scene load_steps=6 format=3 uid="uid://brgncvug5g1in"]
+
+[ext_resource type="PackedScene" uid="uid://cujnbktm33278" path="res://players/human_player.tscn" id="1_ny0t1"]
+[ext_resource type="PackedScene" uid="uid://bkolp8hpnucmy" path="res://cars/racer.tscn" id="2_ny0t1"]
+[ext_resource type="Material" uid="uid://cb10q1nllepml" path="res://assets/materials/rocky_terrain_02_1k.gltf/rocky_terrain_02.tres" id="3_pnvjf"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_6g8e2"]
+size = Vector2(5000, 5000)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ny0t1"]
+size = Vector3(5000, 1, 5000)
+
+[node name="Test" type="Node3D"]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="HumanPlayer" parent="." node_paths=PackedStringArray("vehicle") instance=ExtResource("1_ny0t1")]
+debug = true
+vehicle = NodePath("Racer")
+racing = true
+
+[node name="Racer" parent="HumanPlayer" instance=ExtResource("2_ny0t1")]
+handbrake_force = 45.0
+drift_grip = 0.7
+straight_angle = 1.0
+slide_angle = 15.0
+drift_assist = 2.0
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+material_override = ExtResource("3_pnvjf")
+mesh = SubResource("PlaneMesh_6g8e2")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="MeshInstance3D"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MeshInstance3D/StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+shape = SubResource("BoxShape3D_ny0t1")

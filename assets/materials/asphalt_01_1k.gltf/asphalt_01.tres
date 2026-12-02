@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" load_steps=3 format=3 uid="uid://boauh7xhr6604"]
+
+[ext_resource type="Texture2D" uid="uid://vvush708p0sa" path="res://assets/materials/asphalt_01_1k.gltf/textures/asphalt_01_diff_1k.jpg" id="1_1f2yk"]
+[ext_resource type="Texture2D" uid="uid://crv60mbd14ejv" path="res://assets/materials/asphalt_01_1k.gltf/textures/asphalt_01_rough_1k.jpg" id="2_byrbs"]
+
+[resource]
+resource_name = "asphalt_01"
+cull_mode = 2
+albedo_texture = ExtResource("1_1f2yk")
+metallic_texture = ExtResource("2_byrbs")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_byrbs")
+roughness_texture_channel = 1
+uv1_scale = Vector3(-0.135, -0.135, -0.135)
+uv1_triplanar = true

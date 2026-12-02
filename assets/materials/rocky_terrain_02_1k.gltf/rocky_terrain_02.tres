@@ -1,0 +1,18 @@
+[gd_resource type="StandardMaterial3D" load_steps=4 format=3 uid="uid://cb10q1nllepml"]
+
+[ext_resource type="Texture2D" uid="uid://bqgikl4qxdnt4" path="res://assets/materials/rocky_terrain_02_1k.gltf/textures/rocky_terrain_02_diff_1k.jpg" id="1_5ee01"]
+[ext_resource type="Texture2D" uid="uid://52dbv3leeqb0" path="res://assets/materials/rocky_terrain_02_1k.gltf/textures/rocky_terrain_02_arm_1k.jpg" id="2_an65p"]
+[ext_resource type="Texture2D" uid="uid://cl3cjrasciwqt" path="res://assets/materials/rocky_terrain_02_1k.gltf/textures/rocky_terrain_02_nor_gl_1k.jpg" id="3_8qn7r"]
+
+[resource]
+resource_name = "rocky_terrain_02"
+cull_mode = 2
+albedo_texture = ExtResource("1_5ee01")
+metallic_texture = ExtResource("2_an65p")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_an65p")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3_8qn7r")
+uv1_scale = Vector3(-0.025, -0.025, -0.025)
+uv1_triplanar = true

@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3 uid="uid://cujnbktm33278"]
+
+[ext_resource type="Script" uid="uid://6qtvpkob5af6" path="res://scripts/human_player.gd" id="1_h8y4a"]
+
+[node name="HumanPlayer" type="Node"]
+script = ExtResource("1_h8y4a")
+debug = false
+
+[node name="origin" type="Node3D" parent="."]
+
+[node name="pivot" type="Node3D" parent="origin"]
+
+[node name="Camera3D" type="Camera3D" parent="origin/pivot"]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 2, -6)
+fov = 90.0
