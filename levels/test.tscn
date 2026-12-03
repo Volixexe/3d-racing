@@ -22,11 +22,6 @@ vehicle = NodePath("Racer")
 racing = true
 
 [node name="Racer" parent="HumanPlayer" instance=ExtResource("2_ny0t1")]
-handbrake_force = 45.0
-drift_grip = 0.7
-straight_angle = 1.0
-slide_angle = 15.0
-drift_assist = 2.0
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="."]
 material_override = ExtResource("3_pnvjf")

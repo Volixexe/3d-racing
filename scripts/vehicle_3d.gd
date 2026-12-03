@@ -4,17 +4,17 @@ extends VehicleBody3D
 ## that players (human or AI) call. Attach to the root of every car scene.
 
 @export var vehicle_name := "Vehicle"
-@export var max_steering_angle := 0.5  # radians (~29°)
-@export var max_engine_force := 800.0
-@export var max_brake := 10.0
+@export var max_steering_angle := 0.6  # radians (~29°)
+@export var max_engine_force := 1500.0
+@export var max_brake := 8.0
 
 @export_group("Handbrake / Drift")
-@export var handbrake_force := 15.0
-@export var drift_grip := 1.0          # rear wheel_friction_slip while sliding
-@export var straight_angle := 5.0      # deg: below this the drift ends (full grip)
-@export var slide_angle := 25.0        # deg: above this the rear stays at drift_grip
+@export var handbrake_force := 45.0
+@export var drift_grip := 0.7          # rear wheel_friction_slip while sliding
+@export var straight_angle := 1.0      # deg: below this the drift ends (full grip)
+@export var slide_angle := 15.0        # deg: above this the rear stays at drift_grip
 @export var min_drift_speed := 3.0     # m/s: below this the drift always ends
-@export var drift_assist := 0.0        # extra yaw while drifting (arcade), try 0.5-2
+@export var drift_assist := 2.0        # extra yaw while drifting (arcade), try 0.5-2
 
 var _rear_wheels: Array[VehicleWheel3D] = []
 var _rear_grip := {}                   # wheel -> original friction

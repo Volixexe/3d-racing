@@ -256,9 +256,6 @@ center_of_mass = Vector3(0, 0.25, 0.3)
 inertia = Vector3(329, 383, 66)
 angular_damp = 1.0
 script = ExtResource("1_x1f7x")
-max_steering_angle = 0.6
-max_engine_force = 1500.0
-max_brake = 8.0
 
 [node name="amg Gt body" type="MeshInstance3D" parent="."]
 transform = Transform3D(-1.6919763e-06, 38.707905, 1.6919763e-06, 0, -1.6919763e-06, 38.707905, 38.707905, 1.6919763e-06, 7.3958634e-14, 0, 0, 0)
